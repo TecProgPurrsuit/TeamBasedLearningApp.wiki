@@ -1,7 +1,7 @@
 
 # Summary
 
-[[1. Project description|1. Descrição do Projeto]]
+[[1. Project Overview|1. Project Overview]]
 
 [[2. Used Technologies|2. Used Technologies]]
 
