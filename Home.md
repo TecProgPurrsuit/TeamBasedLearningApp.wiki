@@ -11,6 +11,6 @@
 
 [[5. Configuration Management|5. Configuration Management]]
 
-[[6. Javascript Style Sheet|6. Folha de Estilo Javascript]]
+[[6. Javascript Style Sheet|6. Folha de Estilo Javascript NodeJS]]
 
 [[7. ReactJS Style Sheet|7. Folha de Estilo ReactJS]]
