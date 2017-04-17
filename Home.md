@@ -14,3 +14,5 @@
 [[6. Javascript Style Sheet|6. Javascript Style Sheet]]
 
 [[7. ReactJS Style Sheet|7. ReactJS Style Sheet]]
+
+[[8. Knowledge Chart|8. Knowledge Chart]]
